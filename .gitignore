@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
